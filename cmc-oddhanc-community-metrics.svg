@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Deep minimalist environment gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c0c0c"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+
+    <!-- Emerald green area fill for high-vibe bullish sentiment trajectory -->
+    <linearGradient id="sentiment-area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0.00"/>
+    </linearGradient>
+
+    <!-- Subtle line glow for metric trendline visibility -->
+    <filter id="glow-emerald" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Surface -->
+  <rect width="800" height="450" fill="url(#bg-grad)" rx="6"/>
+  <rect width="798" height="448" x="1" y="1" fill="none" stroke="#222222" stroke-width="1" rx="5"/>
+
+  <!-- Header Section Meta -->
+  <text x="30" y="36" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="14" font-weight="bold" letter-spacing="1.5">COINMARKETCAP ODDHANC COMMUNITY METRICS</text>
+  <text x="770" y="36" fill="#888888" font-family="monospace" font-size="10" text-anchor="end" letter-spacing="1">AGGREGATOR // FOLLOWER_FEED</text>
+  <line x1="30" y1="48" x2="770" y2="48" stroke="#222222" stroke-width="1"/>
+
+  <!-- Left: Real-time Community Engagement HUD Widgets -->
+  <g transform="translate(30, 75)">
+    <!-- Follower Metric Card -->
+    <rect width="210" height="65" fill="#121212" stroke="#222222" stroke-width="1" rx="3"/>
+    <text x="15" y="22" fill="#888888" font-family="monospace" font-size="9" letter-spacing="1">CMC COMMUNITY FOLLOWERS</text>
+    <text x="15" y="48" fill="#ffffff" font-family="monospace" font-size="18" font-weight="bold">65</text>
+    <text x="200" y="46" fill="#00ff88" font-family="monospace" font-size="10" text-anchor="end">+14.2%</text>
+
+    <!-- Sentiment Aggregator Card -->
+    <rect width="210" height="65" y="80" fill="#121212" stroke="#222222" stroke-width="1" rx="3"/>
+    <text x="15" y="102" fill="#888888" font-family="monospace" font-size="9" letter-spacing="1">BULLISH SENTIMENT INDEX</text>
+    <text x="15" y="128" fill="#00ff88" font-family="monospace" font-size="18" font-weight="bold">88%</text>
+    <text x="200" y="126" fill="#888888" font-family="monospace" font-size="9" text-anchor="end">VOTES: 3.1K</text>
+
+    <!-- Post Velocity Card -->
+    <rect width="210" height="65" y="160" fill="#121212" stroke="#222222" stroke-width="1" rx="3"/>
+    <text x="15" y="182" fill="#888888" font-family="monospace" font-size="9" letter-spacing="1">ENGAGEMENT INTENSITY</text>
+    <text x="15" y="208" fill="#ffffff" font-family="monospace" font-size="16" font-weight="bold">HIGH ACCUMULATION</text>
+    <circle cx="195" cy="202" r="4" fill="#00ff88"/>
+  </g>
+
+  <!-- Right: Dynamic Trend Chart Area (Grid Parameters) -->
+  <g transform="translate(190, 0)">
+    <!-- Horizontal Grid Coordinates -->
+    <line x1="90" y1="95" x2="580" y2="95" stroke="#161616" stroke-width="1"/>
+    <line x1="90" y1="155" x2="580" y2="155" stroke="#161616" stroke-width="1"/>
+    <line x1="90" y1="215" x2="580" y2="215" stroke="#161616" stroke-width="1"/>
+    <line x1="90" y1="275" x2="580" y2="275" stroke="#161616" stroke-width="1"/>
+    <line x1="90" y1="335" x2="580" y2="335" stroke="#222222" stroke-width="1"/>
+
+    <!-- Vertical Timeline Divisions -->
+    <line x1="90" y1="95" x2="90" y2="335" stroke="#222222" stroke-width="1"/>
+    <line x1="188" y1="95" x2="188" y2="335" stroke="#161616" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="286" y1="95" x2="286" y2="335" stroke="#161616" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="384" y1="95" x2="384" y2="335" stroke="#161616" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="482" y1="95" x2="482" y2="335" stroke="#161616" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="580" y1="95" x2="580" y2="335" stroke="#222222" stroke-width="1"/>
+
+    <!-- Left Axis Labels (Follower Density Scale Adjusted to Max 100) -->
+    <text x="80" y="99" fill="#666666" font-family="monospace" font-size="9" text-anchor="end">100</text>
+    <text x="80" y="159" fill="#666666" font-family="monospace" font-size="9" text-anchor="end">75</text>
+    <text x="80" y="219" fill="#666666" font-family="monospace" font-size="9" text-anchor="end">50</text>
+    <text x="80" y="279" fill="#666666" font-family="monospace" font-size="9" text-anchor="end">25</text>
+    <text x="80" y="339" fill="#666666" font-family="monospace" font-size="9" text-anchor="end">0</text>
+
+    <!-- Horizontal Scale Labels (Timeline Progression) -->
+    <text x="90" y="357" fill="#666666" font-family="monospace" font-size="9" text-anchor="middle">GENESIS</text>
+    <text x="188" y="357" fill="#666666" font-family="monospace" font-size="9" text-anchor="middle">LAUNCH</text>
+    <text x="286" y="357" fill="#666666" font-family="monospace" font-size="9" text-anchor="middle">FEED_INT</text>
+    <text x="384" y="357" fill="#666666" font-family="monospace" font-size="9" text-anchor="middle">STK_UPD</text>
+    <text x="482" y="357" fill="#666666" font-family="monospace" font-size="9" text-anchor="middle">MIGRATE</text>
+    <text x="580" y="357" fill="#666666" font-family="monospace" font-size="9" text-anchor="middle">CURRENT</text>
+
+    <!-- Sentiment/Follower Curve Area (Calibrated to map perfectly to current value 65) -->
+    <path d="M 90,335 L 140,320 L 188,310 L 240,280 L 286,240 L 340,210 L 384,195 L 445,190 L 482,185 L 530,182 L 580,179 L 580,335 L 90,335 Z" fill="url(#sentiment-area-grad)"/>
+
+    <!-- Emerald Sentiment Growth Vector -->
+    <path d="M 90,335 L 140,320 L 188,310 L 240,280 L 286,240 L 340,210 L 384,195 L 445,190 L 482,185 L 530,182 L 580,179" fill="none" stroke="#00ff88" stroke-width="2" filter="url(#glow-emerald)"/>
+
+    <!-- Verification Grid Intersections -->
+    <circle cx="90" cy="335" r="3" fill="#00ff88"/>
+    <circle cx="188" cy="310" r="3" fill="#00ff88"/>
+    <circle cx="286" cy="240" r="3" fill="#00ff88"/>
+    <circle cx="384" cy="195" r="3" fill="#00ff88"/>
+    <circle cx="482" cy="185" r="3" fill="#00ff88"/>
+    <circle cx="580" cy="179" r="3" fill="#00ff88"/>
+  </g>
+
+  <!-- Bottom Terminal Log Output Panel -->
+  <rect width="740" height="35" x="30" y="385" fill="#090909" stroke="#1a1a1a" stroke-width="1" rx="2"/>
+  <text x="45" y="406" fill="#555555" font-family="monospace" font-size="9" letter-spacing="0.5">METRIC LOGS:</text>
+  <text x="125" y="406" fill="#888888" font-family="monospace" font-size="9" letter-spacing="0.5">SUSTAINED BULLISH MOMENTUM RECONCILED WITH LIVE CMC SYSTEM FEED // END TRANS</text>
+</svg>
